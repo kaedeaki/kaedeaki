@@ -1,12 +1,10 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Madoka Fujii
 ====================================================================================================================================
 
-I am a Data Sciencest who makes value out of data with Finance and Accouning background.
+🧠 Analytics Engineer with 14 years in financial services. I build production data platforms, ML pipelines, and LLM-powered tools for transaction banking.
 
-* 🌍  I'm based in New York City
-* 🧠  I'm learning AI agents.
-* 🤝  I'm open to collaborating on any projects.
-* ⚡  Research Interest in AI agents, Machine Learning, Natural Language Processing, Data Engineering
+## Open to Opportunities 🌍
+Looking for Analytics Engineer / Data Engineer / Applied Data Scientist roles.
 
 ### Skills
 
